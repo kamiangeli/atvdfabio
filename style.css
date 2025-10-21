@@ -1,0 +1,135 @@
+body {
+    background-image: url(Texto\ do\ seu\ parágrafo.png);
+
+    background-color: #000000; 
+    color: #c7a4ff; 
+    font-family: Arial, sans-serif;
+    margin: 0;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000; 
+  }
+  
+  header {
+    background-color: #dab6fc; 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 50px;
+    border-bottom: 2px solid #6a0dad; 
+  }
+  
+  .logo-site {
+    display: flex;
+    align-items: center;
+  }
+  
+  .logo-site img {
+    width: 70px; 
+    height: auto; 
+  }
+  
+  #menu {
+    display: flex;
+    gap: 25px; 
+  }
+  
+  #menu a {
+    color: #a8ff8f; 
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: bold;
+    font-size: 16px;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000; /* Borda preta ao redor do texto */
+  }
+  
+  #menu a:hover {
+    color: #6a0dad; 
+  }
+  
+  #introducao {
+    text-align: center;
+    padding: 20px 10px;
+    border: 2px solid #6a0dad; 
+    border-radius: 15px;
+    background-color: #dab6fc; 
+    color: #a8ff8f; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px auto;
+    max-width: 600px;
+  }
+  
+  #introducao h1 {
+    color: #a8ff8f; 
+    font-size: 36px;
+    margin-bottom: 10px;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000; /* Borda preta ao redor do texto */
+  }
+  
+  #introducao p {
+    color: #a8ff8f; 
+    font-size: 18px;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000; /* Borda preta ao redor do texto */
+  }
+  
+  main {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding-bottom: 50px;
+  }
+  
+  .linguagem {
+    background-color: #dab6fc; 
+    border: 2px solid #6a0dad;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 20px 0;
+    color: #a8ff8f; 
+  }
+  
+  .linguagem-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+  
+  .linguagem-logo {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .linguagem h2 {
+    color: #a8ff8f; /* Texto em verde claro */
+    margin: 0;
+    font-size: 24px;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000; /* Borda preta ao redor do texto */
+  }
+  
+  .linguagem p {
+    color: #a8ff8f; /* Texto em verde claro */
+    margin: 10px 0;
+    font-size: 16px;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000; /* Borda preta ao redor do texto */
+  }
+  
+  .linguagem pre {
+    background-color: #000000; /* Fundo preto */
+    color: #a8ff8f; /* Texto em verde claro */
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 15px;
+    overflow-x: auto;
+    border: 1px solid #6a0dad; /* Borda roxa */
+  }
+  
+  footer {
+    background-color: #0a0a0a;
+    text-align: center;
+    padding: 20px;
+    color: #a566ff;
+    font-size: 14px;
+    border-top: 2px solid #6a0dad;
+  }
